@@ -3,11 +3,11 @@ name = "pysigma-backend-parseable"
 version = "0.1.0"
 description = "pySigma backend for Parseable SQL queries"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = { text = "MIT" }
 authors = [{ name = "Parseable pySigma contributors" }]
 keywords = ["sigma", "pysigma", "parseable", "security", "sql"]
-dependencies = ["pysigma>=1.0.0,<2"]
+dependencies = ["pysigma>=1.0.0,<3"]
 
 [project.optional-dependencies]
 test = [
